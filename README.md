@@ -24,13 +24,13 @@ The project follows a rigorous data science methodology, from raw data to action
 
 ## Key Findings & Visualizations
 - Life expectancy has shown a steady increase over time, with a significant gap between developed and developing nations.
-![Life Expectancy Time Series](visualizations/life_expectancy_time_series.png)
+![Life Expectancy Time Series](Visualizations/life_expectancy_time_series.png)
 
 - There is a strong positive correlation between life expectancy and both GDP and schooling.
-![Correlation Heatmap](visualizations/correlation_heatmap.png)
+![Correlation Heatmap](Visualizations/correlation_heatmap.png)
 
 - Schooling shows a clear positive linear relationship with life expectancy.
-![Schooling and Life Expectancy Regression Plot](visualizations/schooling_regression.png)
+![Schooling and Life Expectancy Regression Plot](Visualizations/schooling_regression.png)
 
 - The choropleth map reveals a clear geographical pattern, with higher life expectancy concentrated in North America, Europe, and Australia.
 (Note: The interactive map is saved as `life_expectancy_map.html` in the `visualizations` folder and cannot be embedded directly in a `README` file.)
